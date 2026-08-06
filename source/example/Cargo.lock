@@ -148,8 +148,6 @@ dependencies = [
  "anyhow",
  "gltf",
  "raylib",
- "serde",
- "serde_json",
 ]
 
 [[package]]

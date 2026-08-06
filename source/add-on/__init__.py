@@ -2,7 +2,7 @@ bl_info = {
     "name"        : "Torch",
     "author"      : "luxreduxdelux",
     "version"     : (1, 0, 0),
-    "blender"     : (5, 2, 0),
+    "blender"     : (4, 5, 0),
     "location"    : "View3D > Sidebar",
     "description" : "One-click light-map bake tool.",
     "category"    : "3D View",
@@ -10,7 +10,6 @@ bl_info = {
 
 #================================================================
 
-from . import general
 from . import blender
 
 #================================================================
